@@ -1,10 +1,6 @@
 # Persian-Voice-Translator
 A Python-based voice translator that converts Persian speech into English text and reads the translated text aloud using Text-to-Speech.
 
-# Persian Voice Translator 
-
-A Python-based voice translation application that converts Persian speech into English text and reads the translated result aloud.
-
 ## 📌 About the Project
 
 This project allows users to speak in Persian and automatically receive an English translation with voice output.
